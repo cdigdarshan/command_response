@@ -1,0 +1,13 @@
+openai-whisper
+librosa
+soundfile
+scikit-learn
+pandas
+joblib
+seqeval
+matplotlib
+streamlit>=1.50
+transformers
+torch
+datasets
+pyarrow

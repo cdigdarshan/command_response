@@ -1,0 +1,121 @@
+id,audio_file,speaker_id,utterance,intent,slot_type,slot_value
+1,alarm_001.wav,Speaker_1,Set an alarm for 5 AM,Set alarm,Time,5 AM
+2,alarm_002.wav,Speaker_2,Wake me up at 5:30 AM,Set alarm,Time,5:30 AM
+3,alarm_003.wav,Speaker_3,Please set alarm for 6 AM,Set alarm,Time,6 AM
+4,alarm_004.wav,Speaker_4,Set my alarm at 6:15 AM,Set alarm,Time,6:15 AM
+5,alarm_005.wav,Speaker_5,Create an alarm for 6:30 AM,Set alarm,Time,6:30 AM
+6,alarm_006.wav,Speaker_6,Set an alarm for 6:45 AM,Set alarm,Time,6:45 AM
+7,alarm_007.wav,Speaker_7,Wake me up at 7 AM,Set alarm,Time,7 AM
+8,alarm_008.wav,Speaker_8,Please set alarm for 7:15 AM,Set alarm,Time,7:15 AM
+9,alarm_009.wav,Speaker_1,Set my alarm at 7:30 AM,Set alarm,Time,7:30 AM
+10,alarm_010.wav,Speaker_2,Create an alarm for 8 AM,Set alarm,Time,8 AM
+11,alarm_011.wav,Speaker_3,Set an alarm for 8:30 AM,Set alarm,Time,8:30 AM
+12,alarm_012.wav,Speaker_4,Wake me up at 9 AM,Set alarm,Time,9 AM
+13,alarm_013.wav,Speaker_5,Please set alarm for 9:30 AM,Set alarm,Time,9:30 AM
+14,alarm_014.wav,Speaker_6,Set my alarm at 10 AM,Set alarm,Time,10 AM
+15,alarm_015.wav,Speaker_7,Create an alarm for 11 AM,Set alarm,Time,11 AM
+16,alarm_016.wav,Speaker_8,Set an alarm for 12 PM,Set alarm,Time,12 PM
+17,alarm_017.wav,Speaker_1,Wake me up at 1 PM,Set alarm,Time,1 PM
+18,alarm_018.wav,Speaker_2,Please set alarm for 2 PM,Set alarm,Time,2 PM
+19,alarm_019.wav,Speaker_3,Set my alarm at 3 PM,Set alarm,Time,3 PM
+20,alarm_020.wav,Speaker_4,Create an alarm for 4 PM,Set alarm,Time,4 PM
+21,alarm_021.wav,Speaker_5,Set an alarm for 5 PM,Set alarm,Time,5 PM
+22,alarm_022.wav,Speaker_6,Wake me up at 6 PM,Set alarm,Time,6 PM
+23,alarm_023.wav,Speaker_7,Please set alarm for 7 PM,Set alarm,Time,7 PM
+24,alarm_024.wav,Speaker_8,Set my alarm at 7:30 PM,Set alarm,Time,7:30 PM
+25,alarm_025.wav,Speaker_1,Create an alarm for 8 PM,Set alarm,Time,8 PM
+26,alarm_026.wav,Speaker_2,Set an alarm for 8:30 PM,Set alarm,Time,8:30 PM
+27,alarm_027.wav,Speaker_3,Wake me up at 9 PM,Set alarm,Time,9 PM
+28,alarm_028.wav,Speaker_4,Please set alarm for 10 PM,Set alarm,Time,10 PM
+29,alarm_029.wav,Speaker_5,Set my alarm at 10:30 PM,Set alarm,Time,10:30 PM
+30,alarm_030.wav,Speaker_6,Create an alarm for 11 PM,Set alarm,Time,11 PM
+31,music_031.wav,Speaker_1,Play music by Arijit Singh,Play music,Artist,Arijit Singh
+32,music_032.wav,Speaker_2,Play songs by Zubeen Garg,Play music,Artist,Zubeen Garg
+33,music_033.wav,Speaker_3,Please play tracks by Shreya Ghoshal,Play music,Artist,Shreya Ghoshal
+34,music_034.wav,Speaker_4,Start playing music by Sonu Nigam,Play music,Artist,Sonu Nigam
+35,music_035.wav,Speaker_5,Play some songs by A R Rahman,Play music,Artist,A R Rahman
+36,music_036.wav,Speaker_6,Play music by Atif Aslam,Play music,Artist,Atif Aslam
+37,music_037.wav,Speaker_7,Play songs by Kishore Kumar,Play music,Artist,Kishore Kumar
+38,music_038.wav,Speaker_8,Please play tracks by Lata Mangeshkar,Play music,Artist,Lata Mangeshkar
+39,music_039.wav,Speaker_1,Start playing music by KK,Play music,Artist,KK
+40,music_040.wav,Speaker_2,Play some songs by Mohit Chauhan,Play music,Artist,Mohit Chauhan
+41,music_041.wav,Speaker_3,Play music by Papon,Play music,Artist,Papon
+42,music_042.wav,Speaker_4,Play songs by Sunidhi Chauhan,Play music,Artist,Sunidhi Chauhan
+43,music_043.wav,Speaker_5,Please play tracks by Shaan,Play music,Artist,Shaan
+44,music_044.wav,Speaker_6,Start playing music by Udit Narayan,Play music,Artist,Udit Narayan
+45,music_045.wav,Speaker_7,Play some songs by Alka Yagnik,Play music,Artist,Alka Yagnik
+46,music_046.wav,Speaker_8,Play music by Jubin Nautiyal,Play music,Artist,Jubin Nautiyal
+47,music_047.wav,Speaker_1,Play songs by Neha Kakkar,Play music,Artist,Neha Kakkar
+48,music_048.wav,Speaker_2,Please play tracks by Darshan Raval,Play music,Artist,Darshan Raval
+49,music_049.wav,Speaker_3,Start playing music by Armaan Malik,Play music,Artist,Armaan Malik
+50,music_050.wav,Speaker_4,Play some songs by Vishal Mishra,Play music,Artist,Vishal Mishra
+51,music_051.wav,Speaker_5,Play music by kumar Sanu,Play music,Artist,kumar Sanu
+52,music_052.wav,Speaker_6,Play songs by Hariharan,Play music,Artist,Hariharan
+53,music_053.wav,Speaker_7,Please play tracks by Shankar Mahadevan,Play music,Artist,Shankar Mahadevan
+54,music_054.wav,Speaker_8,Start playing music by Sukhwinder Singh,Play music,Artist,Sukhwinder Singh
+55,music_055.wav,Speaker_1,Play some songs by Lucky Ali,Play music,Artist,Lucky Ali
+56,music_056.wav,Speaker_2,Play music by Adnan Sami,Play music,Artist,Adnan Sami
+57,music_057.wav,Speaker_3,Play songs by B Praak,Play music,Artist,B Praak
+58,music_058.wav,Speaker_4,Please play tracks by Diljit Dosanjh,Play music,Artist,Diljit Dosanjh
+59,music_059.wav,Speaker_5,Start playing music by Badshah,Play music,Artist,Badshah
+60,music_060.wav,Speaker_6,Play some songs by Amit Trivedi,Play music,Artist,Amit Trivedi
+61,weather_061.wav,Speaker_1,What is the weather in Tezpur?,Weather query,Location,Tezpur
+62,weather_062.wav,Speaker_2,Check the weather in Guwahati,Weather query,Location,Guwahati
+63,weather_063.wav,Speaker_3,How is the weather in Jorhat?,Weather query,Location,Jorhat
+64,weather_064.wav,Speaker_4,Tell me the temperature in Dibrugarh,Weather query,Location,Dibrugarh
+65,weather_065.wav,Speaker_5,What is the forecast in Silchar?,Weather query,Location,Silchar
+66,weather_066.wav,Speaker_6,What is the weather in Nagaon?,Weather query,Location,Nagaon
+67,weather_067.wav,Speaker_7,Check the weather in Tinsukia,Weather query,Location,Tinsukia
+68,weather_068.wav,Speaker_8,How is the weather in Sivasagar?,Weather query,Location,Sivasagar
+69,weather_069.wav,Speaker_1,Tell me the temperature in Goalpara,Weather query,Location,Goalpara
+70,weather_070.wav,Speaker_2,What is the forecast in Duliajan?,Weather query,Location,Duliajan
+71,weather_071.wav,Speaker_3,What is the weather in Shillong?,Weather query,Location,Shillong
+72,weather_072.wav,Speaker_4,Check the weather in Delhi,Weather query,Location,Delhi
+73,weather_073.wav,Speaker_5,How is the weather in Mumbai?,Weather query,Location,Mumbai
+74,weather_074.wav,Speaker_6,Tell me the temperature in Kolkata,Weather query,Location,Kolkata
+75,weather_075.wav,Speaker_7,What is the forecast in Chennai?,Weather query,Location,Chennai
+76,weather_076.wav,Speaker_8,What is the weather in Bangalore?,Weather query,Location,Bangalore
+77,weather_077.wav,Speaker_1,Check the weather in Hyderabad,Weather query,Location,Hyderabad
+78,weather_078.wav,Speaker_2,How is the weather in Pune?,Weather query,Location,Pune
+79,weather_079.wav,Speaker_3,Tell me the temperature in Jaipur,Weather query,Location,Jaipur
+80,weather_080.wav,Speaker_4,What is the forecast in Lucknow?,Weather query,Location,Lucknow
+81,weather_081.wav,Speaker_5,What is the weather in Patna?,Weather query,Location,Patna
+82,weather_082.wav,Speaker_6,Check the weather in Bhopal,Weather query,Location,Bhopal
+83,weather_083.wav,Speaker_7,How is the weather in Indore?,Weather query,Location,Indore
+84,weather_084.wav,Speaker_8,Tell me the temperature in Chandigarh,Weather query,Location,Chandigarh
+85,weather_085.wav,Speaker_1,What is the forecast in Kochi?,Weather query,Location,Kochi
+86,weather_086.wav,Speaker_2,What is the weather in Surat?,Weather query,Location,Surat
+87,weather_087.wav,Speaker_3,Check the weather in Ahmedabad,Weather query,Location,Ahmedabad
+88,weather_088.wav,Speaker_4,How is the weather in Goa?,Weather query,Location,Goa
+89,weather_089.wav,Speaker_5,Tell me the temperature in Shimla,Weather query,Location,Shimla
+90,weather_090.wav,Speaker_6,What is the forecast in Darjeeling?,Weather query,Location,Darjeeling
+91,call_091.wav,Speaker_1,Call Rohan,Make call,Contact,Rohan
+92,call_092.wav,Speaker_2,Please call Priya,Make call,Contact,Priya
+93,call_093.wav,Speaker_3,Dial Rahul,Make call,Contact,Rahul
+94,call_094.wav,Speaker_4,Make a call to Ananya,Make call,Contact,Ananya
+95,call_095.wav,Speaker_5,Phone Vikram,Make call,Contact,Vikram
+96,call_096.wav,Speaker_6,Call Sneha,Make call,Contact,Sneha
+97,call_097.wav,Speaker_7,Please call Amit,Make call,Contact,Amit
+98,call_098.wav,Speaker_8,Dial Neha,Make call,Contact,Neha
+99,call_099.wav,Speaker_1,Make a call to Karan,Make call,Contact,Karan
+100,call_100.wav,Speaker_2,Phone Pooja,Make call,Contact,Pooja
+101,call_101.wav,Speaker_3,Call Arjun,Make call,Contact,Arjun
+102,call_102.wav,Speaker_4,Please call Divya,Make call,Contact,Divya
+103,call_103.wav,Speaker_5,Dial Siddharth,Make call,Contact,Siddharth
+104,call_104.wav,Speaker_6,Make a call to Meera,Make call,Contact,Meera
+105,call_105.wav,Speaker_7,Phone Varun,Make call,Contact,Varun
+106,call_106.wav,Speaker_8,Call Kavita,Make call,Contact,Kavita
+107,call_107.wav,Speaker_1,Please call Rajesh,Make call,Contact,Rajesh
+108,call_108.wav,Speaker_2,Dial Sunita,Make call,Contact,Sunita
+109,call_109.wav,Speaker_3,Make a call to Manish,Make call,Contact,Manish
+110,call_110.wav,Speaker_4,Phone Swati,Make call,Contact,Swati
+111,call_111.wav,Speaker_5,Call Abhishek,Make call,Contact,Abhishek
+112,call_112.wav,Speaker_6,Please call Nisha,Make call,Contact,Nisha
+113,call_113.wav,Speaker_7,Dial Gaurav,Make call,Contact,Gaurav
+114,call_114.wav,Speaker_8,Make a call to ritu,Make call,Contact,ritu
+115,call_115.wav,Speaker_1,Phone Deepak,Make call,Contact,Deepak
+116,call_116.wav,Speaker_2,Call Anjali,Make call,Contact,Anjali
+117,call_117.wav,Speaker_3,Please call Harsh,Make call,Contact,Harsh
+118,call_118.wav,Speaker_4,Dial Preeti,Make call,Contact,Preeti
+119,call_119.wav,Speaker_5,Make a call to Nikhil,Make call,Contact,Nikhil
+120,call_120.wav,Speaker_6,Phone Shweta,Make call,Contact,Shweta

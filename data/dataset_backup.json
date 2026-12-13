@@ -1,0 +1,5020 @@
+[
+  {
+    "id": "slurp_3033",
+    "speaker_id": "slurp_spk_3033",
+    "audio_path": "data/audio/slurp_3033.wav",
+    "transcript": "what's the current weather",
+    "intent": "Weather query",
+    "slots": {},
+    "tokens": [
+      "whats",
+      "the",
+      "current",
+      "weather"
+    ],
+    "bio_tags": [
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "id": "slurp_5172",
+    "speaker_id": "slurp_spk_5172",
+    "audio_path": "data/audio/slurp_5172.wav",
+    "transcript": "please wake me up at seven thirty am",
+    "intent": "Set alarm",
+    "slots": {
+      "Time": "seven thirty am"
+    },
+    "tokens": [
+      "please",
+      "wake",
+      "me",
+      "up",
+      "at",
+      "seven",
+      "thirty",
+      "am"
+    ],
+    "bio_tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-TIME",
+      "I-TIME",
+      "I-TIME"
+    ]
+  },
+  {
+    "id": "slurp_5311",
+    "speaker_id": "slurp_spk_5311",
+    "audio_path": "data/audio/slurp_5311.wav",
+    "transcript": "hey olly play playlist tactics from music",
+    "intent": "Play music",
+    "slots": {},
+    "tokens": [
+      "hey",
+      "olly",
+      "play",
+      "playlist",
+      "tactics",
+      "from",
+      "music"
+    ],
+    "bio_tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "id": "slurp_701",
+    "speaker_id": "slurp_spk_701",
+    "audio_path": "data/audio/slurp_701.wav",
+    "transcript": "check weather",
+    "intent": "Weather query",
+    "slots": {},
+    "tokens": [
+      "check",
+      "weather"
+    ],
+    "bio_tags": [
+      "O",
+      "O"
+    ]
+  },
+  {
+    "id": "slurp_6003",
+    "speaker_id": "slurp_spk_6003",
+    "audio_path": "data/audio/slurp_6003.wav",
+    "transcript": "do i need to wear some warm clothes today",
+    "intent": "Weather query",
+    "slots": {
+      "Date": "today"
+    },
+    "tokens": [
+      "do",
+      "i",
+      "need",
+      "to",
+      "wear",
+      "some",
+      "warm",
+      "clothes",
+      "today"
+    ],
+    "bio_tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-DATE"
+    ]
+  },
+  {
+    "id": "slurp_4656",
+    "speaker_id": "slurp_spk_4656",
+    "audio_path": "data/audio/slurp_4656.wav",
+    "transcript": "set an alarm for thursday at seven pm",
+    "intent": "Set alarm",
+    "slots": {
+      "Date": "thursday",
+      "Time": "seven pm"
+    },
+    "tokens": [
+      "set",
+      "an",
+      "alarm",
+      "for",
+      "thursday",
+      "at",
+      "seven",
+      "pm"
+    ],
+    "bio_tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-DATE",
+      "O",
+      "B-TIME",
+      "I-TIME"
+    ]
+  },
+  {
+    "id": "slurp_5078",
+    "speaker_id": "slurp_spk_5078",
+    "audio_path": "data/audio/slurp_5078.wav",
+    "transcript": "do i need a coat",
+    "intent": "Weather query",
+    "slots": {},
+    "tokens": [
+      "do",
+      "i",
+      "need",
+      "a",
+      "coat"
+    ],
+    "bio_tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "id": "slurp_16116",
+    "speaker_id": "slurp_spk_16116",
+    "audio_path": "data/audio/slurp_16116.wav",
+    "transcript": "between ten pm to nine am all emails received is to be replied to",
+    "intent": "Email contact",
+    "slots": {
+      "Time": "ten pm"
+    },
+    "tokens": [
+      "between",
+      "ten",
+      "pm",
+      "to",
+      "nine",
+      "am",
+      "all",
+      "emails",
+      "received",
+      "is",
+      "to",
+      "be",
+      "replied",
+      "to"
+    ],
+    "bio_tags": [
+      "O",
+      "B-TIME",
+      "I-TIME",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "id": "slurp_3476",
+    "speaker_id": "slurp_spk_3476",
+    "audio_path": "data/audio/slurp_3476.wav",
+    "transcript": "get me to alarm setting",
+    "intent": "Set alarm",
+    "slots": {},
+    "tokens": [
+      "get",
+      "me",
+      "to",
+      "alarm",
+      "setting"
+    ],
+    "bio_tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "id": "slurp_4140",
+    "speaker_id": "slurp_spk_4140",
+    "audio_path": "data/audio/slurp_4140.wav",
+    "transcript": "when is it suppose to be above fifty again",
+    "intent": "Weather query",
+    "slots": {},
+    "tokens": [
+      "when",
+      "is",
+      "it",
+      "suppose",
+      "to",
+      "be",
+      "above",
+      "fifty",
+      "again"
+    ],
+    "bio_tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "id": "slurp_5624",
+    "speaker_id": "slurp_spk_5624",
+    "audio_path": "data/audio/slurp_5624.wav",
+    "transcript": "alarm five pm",
+    "intent": "Set alarm",
+    "slots": {
+      "Time": "five pm"
+    },
+    "tokens": [
+      "alarm",
+      "five",
+      "pm"
+    ],
+    "bio_tags": [
+      "O",
+      "B-TIME",
+      "I-TIME"
+    ]
+  },
+  {
+    "id": "slurp_16190",
+    "speaker_id": "slurp_spk_16190",
+    "audio_path": "data/audio/slurp_16190.wav",
+    "transcript": "write email to my company mate to submit the task tomorrow",
+    "intent": "Email contact",
+    "slots": {
+      "Contact": "company mate",
+      "Date": "tomorrow"
+    },
+    "tokens": [
+      "write",
+      "email",
+      "to",
+      "my",
+      "company",
+      "mate",
+      "to",
+      "submit",
+      "the",
+      "task",
+      "tomorrow"
+    ],
+    "bio_tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-CONTACT",
+      "I-CONTACT",
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-DATE"
+    ]
+  },
+  {
+    "id": "slurp_4539",
+    "speaker_id": "slurp_spk_4539",
+    "audio_path": "data/audio/slurp_4539.wav",
+    "transcript": "i did not want you to send that text yet wait until i say send",
+    "intent": "Email contact",
+    "slots": {},
+    "tokens": [
+      "i",
+      "did",
+      "not",
+      "want",
+      "you",
+      "to",
+      "send",
+      "that",
+      "text",
+      "yet",
+      "wait",
+      "until",
+      "i",
+      "say",
+      "send"
+    ],
+    "bio_tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "id": "slurp_16743",
+    "speaker_id": "slurp_spk_16743",
+    "audio_path": "data/audio/slurp_16743.wav",
+    "transcript": "send the following email to my sister",
+    "intent": "Email contact",
+    "slots": {
+      "Contact": "sister"
+    },
+    "tokens": [
+      "send",
+      "the",
+      "following",
+      "email",
+      "to",
+      "my",
+      "sister"
+    ],
+    "bio_tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-CONTACT"
+    ]
+  },
+  {
+    "id": "slurp_17027",
+    "speaker_id": "slurp_spk_17027",
+    "audio_path": "data/audio/slurp_17027.wav",
+    "transcript": "let's email sandy",
+    "intent": "Email contact",
+    "slots": {
+      "Contact": "sandy"
+    },
+    "tokens": [
+      "lets",
+      "email",
+      "sandy"
+    ],
+    "bio_tags": [
+      "O",
+      "O",
+      "B-CONTACT"
+    ]
+  },
+  {
+    "id": "slurp_16174",
+    "speaker_id": "slurp_spk_16174",
+    "audio_path": "data/audio/slurp_16174.wav",
+    "transcript": "send email to boss not feeling well taking a sick day",
+    "intent": "Email contact",
+    "slots": {
+      "Contact": "boss"
+    },
+    "tokens": [
+      "send",
+      "email",
+      "to",
+      "boss",
+      "not",
+      "feeling",
+      "well",
+      "taking",
+      "a",
+      "sick",
+      "day"
+    ],
+    "bio_tags": [
+      "O",
+      "O",
+      "O",
+      "B-CONTACT",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "id": "slurp_16143",
+    "speaker_id": "slurp_spk_16143",
+    "audio_path": "data/audio/slurp_16143.wav",
+    "transcript": "create an email to aran",
+    "intent": "Email contact",
+    "slots": {
+      "Contact": "aran"
+    },
+    "tokens": [
+      "create",
+      "an",
+      "email",
+      "to",
+      "aran"
+    ],
+    "bio_tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-CONTACT"
+    ]
+  },
+  {
+    "id": "slurp_5712",
+    "speaker_id": "slurp_spk_5712",
+    "audio_path": "data/audio/slurp_5712.wav",
+    "transcript": "will this morning stay sunny",
+    "intent": "Weather query",
+    "slots": {},
+    "tokens": [
+      "will",
+      "this",
+      "morning",
+      "stay",
+      "sunny"
+    ],
+    "bio_tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "id": "slurp_16281",
+    "speaker_id": "slurp_spk_16281",
+    "audio_path": "data/audio/slurp_16281.wav",
+    "transcript": "please send an email to toms principal in regards to the meeting we have tomorrow",
+    "intent": "Email contact",
+    "slots": {
+      "Contact": "toms principal",
+      "Date": "tomorrow"
+    },
+    "tokens": [
+      "please",
+      "send",
+      "an",
+      "email",
+      "to",
+      "toms",
+      "principal",
+      "in",
+      "regards",
+      "to",
+      "the",
+      "meeting",
+      "we",
+      "have",
+      "tomorrow"
+    ],
+    "bio_tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-CONTACT",
+      "I-CONTACT",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-DATE"
+    ]
+  },
+  {
+    "id": "slurp_5020",
+    "speaker_id": "slurp_spk_5020",
+    "audio_path": "data/audio/slurp_5020.wav",
+    "transcript": "play my itunes music",
+    "intent": "Play music",
+    "slots": {},
+    "tokens": [
+      "play",
+      "my",
+      "itunes",
+      "music"
+    ],
+    "bio_tags": [
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "id": "slurp_16497",
+    "speaker_id": "slurp_spk_16497",
+    "audio_path": "data/audio/slurp_16497.wav",
+    "transcript": "send a request to martin",
+    "intent": "Email contact",
+    "slots": {
+      "Contact": "martin"
+    },
+    "tokens": [
+      "send",
+      "a",
+      "request",
+      "to",
+      "martin"
+    ],
+    "bio_tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-CONTACT"
+    ]
+  },
+  {
+    "id": "slurp_2195",
+    "speaker_id": "slurp_spk_2195",
+    "audio_path": "data/audio/slurp_2195.wav",
+    "transcript": "set an alarm",
+    "intent": "Set alarm",
+    "slots": {},
+    "tokens": [
+      "set",
+      "an",
+      "alarm"
+    ],
+    "bio_tags": [
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "id": "slurp_4226",
+    "speaker_id": "slurp_spk_4226",
+    "audio_path": "data/audio/slurp_4226.wav",
+    "transcript": "turn on my playlist of country music",
+    "intent": "Play music",
+    "slots": {},
+    "tokens": [
+      "turn",
+      "on",
+      "my",
+      "playlist",
+      "of",
+      "country",
+      "music"
+    ],
+    "bio_tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "id": "slurp_16209",
+    "speaker_id": "slurp_spk_16209",
+    "audio_path": "data/audio/slurp_16209.wav",
+    "transcript": "send email to nancy about tomorrow's work party details",
+    "intent": "Email contact",
+    "slots": {
+      "Contact": "nancy",
+      "Date": "tomorrow's"
+    },
+    "tokens": [
+      "send",
+      "email",
+      "to",
+      "nancy",
+      "about",
+      "tomorrows",
+      "work",
+      "party",
+      "details"
+    ],
+    "bio_tags": [
+      "O",
+      "O",
+      "O",
+      "B-CONTACT",
+      "O",
+      "B-DATE",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "id": "slurp_893",
+    "speaker_id": "slurp_spk_893",
+    "audio_path": "data/audio/slurp_893.wav",
+    "transcript": "play music now",
+    "intent": "Play music",
+    "slots": {},
+    "tokens": [
+      "play",
+      "music",
+      "now"
+    ],
+    "bio_tags": [
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "id": "slurp_461",
+    "speaker_id": "slurp_spk_461",
+    "audio_path": "data/audio/slurp_461.wav",
+    "transcript": "i want to listen classical music",
+    "intent": "Play music",
+    "slots": {},
+    "tokens": [
+      "i",
+      "want",
+      "to",
+      "listen",
+      "classical",
+      "music"
+    ],
+    "bio_tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "id": "slurp_17016",
+    "speaker_id": "slurp_spk_17016",
+    "audio_path": "data/audio/slurp_17016.wav",
+    "transcript": "i want a reply to the email",
+    "intent": "Email contact",
+    "slots": {},
+    "tokens": [
+      "i",
+      "want",
+      "a",
+      "reply",
+      "to",
+      "the",
+      "email"
+    ],
+    "bio_tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "id": "slurp_655",
+    "speaker_id": "slurp_spk_655",
+    "audio_path": "data/audio/slurp_655.wav",
+    "transcript": "how is the current weather in california",
+    "intent": "Weather query",
+    "slots": {
+      "Location": "california"
+    },
+    "tokens": [
+      "how",
+      "is",
+      "the",
+      "current",
+      "weather",
+      "in",
+      "california"
+    ],
+    "bio_tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-LOCATION"
+    ]
+  },
+  {
+    "id": "slurp_1322",
+    "speaker_id": "slurp_spk_1322",
+    "audio_path": "data/audio/slurp_1322.wav",
+    "transcript": "get today's weather report",
+    "intent": "Weather query",
+    "slots": {
+      "Date": "today's"
+    },
+    "tokens": [
+      "get",
+      "todays",
+      "weather",
+      "report"
+    ],
+    "bio_tags": [
+      "O",
+      "B-DATE",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "id": "slurp_3696",
+    "speaker_id": "slurp_spk_3696",
+    "audio_path": "data/audio/slurp_3696.wav",
+    "transcript": "google set my alarm to go off in an hour",
+    "intent": "Set alarm",
+    "slots": {
+      "Time": "an hour"
+    },
+    "tokens": [
+      "google",
+      "set",
+      "my",
+      "alarm",
+      "to",
+      "go",
+      "off",
+      "in",
+      "an",
+      "hour"
+    ],
+    "bio_tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-TIME",
+      "I-TIME"
+    ]
+  },
+  {
+    "id": "slurp_16618",
+    "speaker_id": "slurp_spk_16618",
+    "audio_path": "data/audio/slurp_16618.wav",
+    "transcript": "draft an email to kailey about work later",
+    "intent": "Email contact",
+    "slots": {
+      "Contact": "kailey"
+    },
+    "tokens": [
+      "draft",
+      "an",
+      "email",
+      "to",
+      "kailey",
+      "about",
+      "work",
+      "later"
+    ],
+    "bio_tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-CONTACT",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "id": "slurp_3585",
+    "speaker_id": "slurp_spk_3585",
+    "audio_path": "data/audio/slurp_3585.wav",
+    "transcript": "what is the weather in london",
+    "intent": "Weather query",
+    "slots": {
+      "Location": "london"
+    },
+    "tokens": [
+      "what",
+      "is",
+      "the",
+      "weather",
+      "in",
+      "london"
+    ],
+    "bio_tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-LOCATION"
+    ]
+  },
+  {
+    "id": "slurp_3497",
+    "speaker_id": "slurp_spk_3497",
+    "audio_path": "data/audio/slurp_3497.wav",
+    "transcript": "play only songs by the beatles please",
+    "intent": "Play music",
+    "slots": {
+      "Artist": "beatles"
+    },
+    "tokens": [
+      "play",
+      "only",
+      "songs",
+      "by",
+      "the",
+      "beatles",
+      "please"
+    ],
+    "bio_tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-ARTIST",
+      "O"
+    ]
+  },
+  {
+    "id": "slurp_1939",
+    "speaker_id": "slurp_spk_1939",
+    "audio_path": "data/audio/slurp_1939.wav",
+    "transcript": "open a song from the given list",
+    "intent": "Play music",
+    "slots": {},
+    "tokens": [
+      "open",
+      "a",
+      "song",
+      "from",
+      "the",
+      "given",
+      "list"
+    ],
+    "bio_tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "id": "slurp_5656",
+    "speaker_id": "slurp_spk_5656",
+    "audio_path": "data/audio/slurp_5656.wav",
+    "transcript": "play for me the music by michael jackson",
+    "intent": "Play music",
+    "slots": {
+      "Artist": "michael jackson"
+    },
+    "tokens": [
+      "play",
+      "for",
+      "me",
+      "the",
+      "music",
+      "by",
+      "michael",
+      "jackson"
+    ],
+    "bio_tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-ARTIST",
+      "I-ARTIST"
+    ]
+  },
+  {
+    "id": "slurp_6150",
+    "speaker_id": "slurp_spk_6150",
+    "audio_path": "data/audio/slurp_6150.wav",
+    "transcript": "find jazz music on my playlist",
+    "intent": "Play music",
+    "slots": {},
+    "tokens": [
+      "find",
+      "jazz",
+      "music",
+      "on",
+      "my",
+      "playlist"
+    ],
+    "bio_tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "id": "slurp_5373",
+    "speaker_id": "slurp_spk_5373",
+    "audio_path": "data/audio/slurp_5373.wav",
+    "transcript": "bring up my last playlist from tidal",
+    "intent": "Play music",
+    "slots": {},
+    "tokens": [
+      "bring",
+      "up",
+      "my",
+      "last",
+      "playlist",
+      "from",
+      "tidal"
+    ],
+    "bio_tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "id": "slurp_5685",
+    "speaker_id": "slurp_spk_5685",
+    "audio_path": "data/audio/slurp_5685.wav",
+    "transcript": "play item one",
+    "intent": "Play music",
+    "slots": {},
+    "tokens": [
+      "play",
+      "item",
+      "one"
+    ],
+    "bio_tags": [
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "id": "slurp_16905",
+    "speaker_id": "slurp_spk_16905",
+    "audio_path": "data/audio/slurp_16905.wav",
+    "transcript": "send an email to my family telling them about my upcoming birthday plans",
+    "intent": "Email contact",
+    "slots": {
+      "Contact": "family"
+    },
+    "tokens": [
+      "send",
+      "an",
+      "email",
+      "to",
+      "my",
+      "family",
+      "telling",
+      "them",
+      "about",
+      "my",
+      "upcoming",
+      "birthday",
+      "plans"
+    ],
+    "bio_tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-CONTACT",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "id": "slurp_5484",
+    "speaker_id": "slurp_spk_5484",
+    "audio_path": "data/audio/slurp_5484.wav",
+    "transcript": "is it too hot for pants",
+    "intent": "Weather query",
+    "slots": {},
+    "tokens": [
+      "is",
+      "it",
+      "too",
+      "hot",
+      "for",
+      "pants"
+    ],
+    "bio_tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "id": "slurp_3106",
+    "speaker_id": "slurp_spk_3106",
+    "audio_path": "data/audio/slurp_3106.wav",
+    "transcript": "what's the weather like today",
+    "intent": "Weather query",
+    "slots": {
+      "Date": "today"
+    },
+    "tokens": [
+      "whats",
+      "the",
+      "weather",
+      "like",
+      "today"
+    ],
+    "bio_tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-DATE"
+    ]
+  },
+  {
+    "id": "slurp_16536",
+    "speaker_id": "slurp_spk_16536",
+    "audio_path": "data/audio/slurp_16536.wav",
+    "transcript": "send an email to my supervisor",
+    "intent": "Email contact",
+    "slots": {
+      "Contact": "supervisor"
+    },
+    "tokens": [
+      "send",
+      "an",
+      "email",
+      "to",
+      "my",
+      "supervisor"
+    ],
+    "bio_tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-CONTACT"
+    ]
+  },
+  {
+    "id": "slurp_16950",
+    "speaker_id": "slurp_spk_16950",
+    "audio_path": "data/audio/slurp_16950.wav",
+    "transcript": "new email for contact",
+    "intent": "Email contact",
+    "slots": {},
+    "tokens": [
+      "new",
+      "email",
+      "for",
+      "contact"
+    ],
+    "bio_tags": [
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "id": "slurp_6088",
+    "speaker_id": "slurp_spk_6088",
+    "audio_path": "data/audio/slurp_6088.wav",
+    "transcript": "is it going to be sunny next week on tuesday",
+    "intent": "Weather query",
+    "slots": {
+      "Date": "tuesday"
+    },
+    "tokens": [
+      "is",
+      "it",
+      "going",
+      "to",
+      "be",
+      "sunny",
+      "next",
+      "week",
+      "on",
+      "tuesday"
+    ],
+    "bio_tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-DATE"
+    ]
+  },
+  {
+    "id": "slurp_4655",
+    "speaker_id": "slurp_spk_4655",
+    "audio_path": "data/audio/slurp_4655.wav",
+    "transcript": "set alarm for one hour from now",
+    "intent": "Set alarm",
+    "slots": {
+      "Time": "one hour from now"
+    },
+    "tokens": [
+      "set",
+      "alarm",
+      "for",
+      "one",
+      "hour",
+      "from",
+      "now"
+    ],
+    "bio_tags": [
+      "O",
+      "O",
+      "O",
+      "B-TIME",
+      "I-TIME",
+      "I-TIME",
+      "I-TIME"
+    ]
+  },
+  {
+    "id": "slurp_596",
+    "speaker_id": "slurp_spk_596",
+    "audio_path": "data/audio/slurp_596.wav",
+    "transcript": "can you turn on the hit song of lady gaga",
+    "intent": "Play music",
+    "slots": {
+      "Artist": "lady gaga"
+    },
+    "tokens": [
+      "can",
+      "you",
+      "turn",
+      "on",
+      "the",
+      "hit",
+      "song",
+      "of",
+      "lady",
+      "gaga"
+    ],
+    "bio_tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-ARTIST",
+      "I-ARTIST"
+    ]
+  },
+  {
+    "id": "slurp_567",
+    "speaker_id": "slurp_spk_567",
+    "audio_path": "data/audio/slurp_567.wav",
+    "transcript": "how warm is it",
+    "intent": "Weather query",
+    "slots": {},
+    "tokens": [
+      "how",
+      "warm",
+      "is",
+      "it"
+    ],
+    "bio_tags": [
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "id": "slurp_17149",
+    "speaker_id": "slurp_spk_17149",
+    "audio_path": "data/audio/slurp_17149.wav",
+    "transcript": "i want to check julia's available dates so would you send her mail and ask about it",
+    "intent": "Email contact",
+    "slots": {
+      "Contact": "julia's"
+    },
+    "tokens": [
+      "i",
+      "want",
+      "to",
+      "check",
+      "julias",
+      "available",
+      "dates",
+      "so",
+      "would",
+      "you",
+      "send",
+      "her",
+      "mail",
+      "and",
+      "ask",
+      "about",
+      "it"
+    ],
+    "bio_tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-CONTACT",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "id": "slurp_108",
+    "speaker_id": "slurp_spk_108",
+    "audio_path": "data/audio/slurp_108.wav",
+    "transcript": "play a song i like",
+    "intent": "Play music",
+    "slots": {},
+    "tokens": [
+      "play",
+      "a",
+      "song",
+      "i",
+      "like"
+    ],
+    "bio_tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "id": "slurp_3552",
+    "speaker_id": "slurp_spk_3552",
+    "audio_path": "data/audio/slurp_3552.wav",
+    "transcript": "please play workout playlist",
+    "intent": "Play music",
+    "slots": {},
+    "tokens": [
+      "please",
+      "play",
+      "workout",
+      "playlist"
+    ],
+    "bio_tags": [
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "id": "slurp_5073",
+    "speaker_id": "slurp_spk_5073",
+    "audio_path": "data/audio/slurp_5073.wav",
+    "transcript": "six am alarm please",
+    "intent": "Set alarm",
+    "slots": {
+      "Time": "six am"
+    },
+    "tokens": [
+      "six",
+      "am",
+      "alarm",
+      "please"
+    ],
+    "bio_tags": [
+      "B-TIME",
+      "I-TIME",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "id": "slurp_3480",
+    "speaker_id": "slurp_spk_3480",
+    "audio_path": "data/audio/slurp_3480.wav",
+    "transcript": "play best hits from given artist",
+    "intent": "Play music",
+    "slots": {},
+    "tokens": [
+      "play",
+      "best",
+      "hits",
+      "from",
+      "given",
+      "artist"
+    ],
+    "bio_tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "id": "slurp_5110",
+    "speaker_id": "slurp_spk_5110",
+    "audio_path": "data/audio/slurp_5110.wav",
+    "transcript": "start playing thinking out loud now",
+    "intent": "Play music",
+    "slots": {},
+    "tokens": [
+      "start",
+      "playing",
+      "thinking",
+      "out",
+      "loud",
+      "now"
+    ],
+    "bio_tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "id": "slurp_2788",
+    "speaker_id": "slurp_spk_2788",
+    "audio_path": "data/audio/slurp_2788.wav",
+    "transcript": "play something by the used",
+    "intent": "Play music",
+    "slots": {
+      "Artist": "the used"
+    },
+    "tokens": [
+      "play",
+      "something",
+      "by",
+      "the",
+      "used"
+    ],
+    "bio_tags": [
+      "O",
+      "O",
+      "O",
+      "B-ARTIST",
+      "I-ARTIST"
+    ]
+  },
+  {
+    "id": "slurp_7577",
+    "speaker_id": "slurp_spk_7577",
+    "audio_path": "data/audio/slurp_7577.wav",
+    "transcript": "repeat alarm",
+    "intent": "Set alarm",
+    "slots": {},
+    "tokens": [
+      "repeat",
+      "alarm"
+    ],
+    "bio_tags": [
+      "O",
+      "O"
+    ]
+  },
+  {
+    "id": "slurp_2574",
+    "speaker_id": "slurp_spk_2574",
+    "audio_path": "data/audio/slurp_2574.wav",
+    "transcript": "play the celine dion song from the titanic movie",
+    "intent": "Play music",
+    "slots": {
+      "Artist": "celine dion"
+    },
+    "tokens": [
+      "play",
+      "the",
+      "celine",
+      "dion",
+      "song",
+      "from",
+      "the",
+      "titanic",
+      "movie"
+    ],
+    "bio_tags": [
+      "O",
+      "O",
+      "B-ARTIST",
+      "I-ARTIST",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "id": "slurp_3490",
+    "speaker_id": "slurp_spk_3490",
+    "audio_path": "data/audio/slurp_3490.wav",
+    "transcript": "play songs by the beatles please",
+    "intent": "Play music",
+    "slots": {
+      "Artist": "beatles"
+    },
+    "tokens": [
+      "play",
+      "songs",
+      "by",
+      "the",
+      "beatles",
+      "please"
+    ],
+    "bio_tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-ARTIST",
+      "O"
+    ]
+  },
+  {
+    "id": "slurp_7733",
+    "speaker_id": "slurp_spk_7733",
+    "audio_path": "data/audio/slurp_7733.wav",
+    "transcript": "wake me up every weekday at seven am",
+    "intent": "Set alarm",
+    "slots": {
+      "Time": "seven am"
+    },
+    "tokens": [
+      "wake",
+      "me",
+      "up",
+      "every",
+      "weekday",
+      "at",
+      "seven",
+      "am"
+    ],
+    "bio_tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-TIME",
+      "I-TIME"
+    ]
+  },
+  {
+    "id": "slurp_4471",
+    "speaker_id": "slurp_spk_4471",
+    "audio_path": "data/audio/slurp_4471.wav",
+    "transcript": "answer email from",
+    "intent": "Weather query",
+    "slots": {},
+    "tokens": [
+      "answer",
+      "email",
+      "from"
+    ],
+    "bio_tags": [
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "id": "slurp_3764",
+    "speaker_id": "slurp_spk_3764",
+    "audio_path": "data/audio/slurp_3764.wav",
+    "transcript": "set alarm for nine am",
+    "intent": "Set alarm",
+    "slots": {
+      "Time": "nine am"
+    },
+    "tokens": [
+      "set",
+      "alarm",
+      "for",
+      "nine",
+      "am"
+    ],
+    "bio_tags": [
+      "O",
+      "O",
+      "O",
+      "B-TIME",
+      "I-TIME"
+    ]
+  },
+  {
+    "id": "slurp_16449",
+    "speaker_id": "slurp_spk_16449",
+    "audio_path": "data/audio/slurp_16449.wav",
+    "transcript": "i need to edit marie jones email address to read",
+    "intent": "Email contact",
+    "slots": {
+      "Contact": "marie jones"
+    },
+    "tokens": [
+      "i",
+      "need",
+      "to",
+      "edit",
+      "marie",
+      "jones",
+      "email",
+      "address",
+      "to",
+      "read"
+    ],
+    "bio_tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-CONTACT",
+      "I-CONTACT",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "id": "slurp_257",
+    "speaker_id": "slurp_spk_257",
+    "audio_path": "data/audio/slurp_257.wav",
+    "transcript": "olly play music from my favorite pianist",
+    "intent": "Play music",
+    "slots": {},
+    "tokens": [
+      "olly",
+      "play",
+      "music",
+      "from",
+      "my",
+      "favorite",
+      "pianist"
+    ],
+    "bio_tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "id": "slurp_2039",
+    "speaker_id": "slurp_spk_2039",
+    "audio_path": "data/audio/slurp_2039.wav",
+    "transcript": "it's pleasant today",
+    "intent": "Weather query",
+    "slots": {
+      "Date": "today"
+    },
+    "tokens": [
+      "its",
+      "pleasant",
+      "today"
+    ],
+    "bio_tags": [
+      "O",
+      "O",
+      "B-DATE"
+    ]
+  },
+  {
+    "id": "slurp_1735",
+    "speaker_id": "slurp_spk_1735",
+    "audio_path": "data/audio/slurp_1735.wav",
+    "transcript": "i want to hear country music",
+    "intent": "Play music",
+    "slots": {},
+    "tokens": [
+      "i",
+      "want",
+      "to",
+      "hear",
+      "country",
+      "music"
+    ],
+    "bio_tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "id": "slurp_3491",
+    "speaker_id": "slurp_spk_3491",
+    "audio_path": "data/audio/slurp_3491.wav",
+    "transcript": "let's play that song again",
+    "intent": "Play music",
+    "slots": {},
+    "tokens": [
+      "lets",
+      "play",
+      "that",
+      "song",
+      "again"
+    ],
+    "bio_tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "id": "slurp_34",
+    "speaker_id": "slurp_spk_34",
+    "audio_path": "data/audio/slurp_34.wav",
+    "transcript": "i want to listen arijit singh song once again",
+    "intent": "Play music",
+    "slots": {
+      "Artist": "arijit singh"
+    },
+    "tokens": [
+      "i",
+      "want",
+      "to",
+      "listen",
+      "arijit",
+      "singh",
+      "song",
+      "once",
+      "again"
+    ],
+    "bio_tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-ARTIST",
+      "I-ARTIST",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "id": "slurp_4849",
+    "speaker_id": "slurp_spk_4849",
+    "audio_path": "data/audio/slurp_4849.wav",
+    "transcript": "set an alarm for eight pm",
+    "intent": "Set alarm",
+    "slots": {
+      "Time": "eight pm"
+    },
+    "tokens": [
+      "set",
+      "an",
+      "alarm",
+      "for",
+      "eight",
+      "pm"
+    ],
+    "bio_tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-TIME",
+      "I-TIME"
+    ]
+  },
+  {
+    "id": "slurp_1891",
+    "speaker_id": "slurp_spk_1891",
+    "audio_path": "data/audio/slurp_1891.wav",
+    "transcript": "how the weather today",
+    "intent": "Weather query",
+    "slots": {
+      "Date": "today"
+    },
+    "tokens": [
+      "how",
+      "the",
+      "weather",
+      "today"
+    ],
+    "bio_tags": [
+      "O",
+      "O",
+      "O",
+      "B-DATE"
+    ]
+  },
+  {
+    "id": "slurp_4234",
+    "speaker_id": "slurp_spk_4234",
+    "audio_path": "data/audio/slurp_4234.wav",
+    "transcript": "play my favorite song by london grammar",
+    "intent": "Play music",
+    "slots": {
+      "Artist": "london grammar"
+    },
+    "tokens": [
+      "play",
+      "my",
+      "favorite",
+      "song",
+      "by",
+      "london",
+      "grammar"
+    ],
+    "bio_tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-ARTIST",
+      "I-ARTIST"
+    ]
+  },
+  {
+    "id": "slurp_4372",
+    "speaker_id": "slurp_spk_4372",
+    "audio_path": "data/audio/slurp_4372.wav",
+    "transcript": "i want to hear my favorite song",
+    "intent": "Play music",
+    "slots": {},
+    "tokens": [
+      "i",
+      "want",
+      "to",
+      "hear",
+      "my",
+      "favorite",
+      "song"
+    ],
+    "bio_tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "id": "slurp_2475",
+    "speaker_id": "slurp_spk_2475",
+    "audio_path": "data/audio/slurp_2475.wav",
+    "transcript": "play music that are classical only",
+    "intent": "Play music",
+    "slots": {},
+    "tokens": [
+      "play",
+      "music",
+      "that",
+      "are",
+      "classical",
+      "only"
+    ],
+    "bio_tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "id": "slurp_4324",
+    "speaker_id": "slurp_spk_4324",
+    "audio_path": "data/audio/slurp_4324.wav",
+    "transcript": "play mocking bird by eminem",
+    "intent": "Play music",
+    "slots": {
+      "Artist": "eminem"
+    },
+    "tokens": [
+      "play",
+      "mocking",
+      "bird",
+      "by",
+      "eminem"
+    ],
+    "bio_tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-ARTIST"
+    ]
+  },
+  {
+    "id": "slurp_3634",
+    "speaker_id": "slurp_spk_3634",
+    "audio_path": "data/audio/slurp_3634.wav",
+    "transcript": "play be warned by tech n9ne",
+    "intent": "Play music",
+    "slots": {
+      "Artist": "tech n9ne"
+    },
+    "tokens": [
+      "play",
+      "be",
+      "warned",
+      "by",
+      "tech",
+      "n9ne"
+    ],
+    "bio_tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-ARTIST",
+      "I-ARTIST"
+    ]
+  },
+  {
+    "id": "slurp_16258",
+    "speaker_id": "slurp_spk_16258",
+    "audio_path": "data/audio/slurp_16258.wav",
+    "transcript": "please email to my wife about next week weather",
+    "intent": "Email contact",
+    "slots": {
+      "Contact": "wife",
+      "Date": "next week"
+    },
+    "tokens": [
+      "please",
+      "email",
+      "to",
+      "my",
+      "wife",
+      "about",
+      "next",
+      "week",
+      "weather"
+    ],
+    "bio_tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-CONTACT",
+      "O",
+      "B-DATE",
+      "I-DATE",
+      "O"
+    ]
+  },
+  {
+    "id": "slurp_2535",
+    "speaker_id": "slurp_spk_2535",
+    "audio_path": "data/audio/slurp_2535.wav",
+    "transcript": "open spotify and play list five",
+    "intent": "Play music",
+    "slots": {},
+    "tokens": [
+      "open",
+      "spotify",
+      "and",
+      "play",
+      "list",
+      "five"
+    ],
+    "bio_tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "id": "slurp_5947",
+    "speaker_id": "slurp_spk_5947",
+    "audio_path": "data/audio/slurp_5947.wav",
+    "transcript": "let me hear my number one favorite play list",
+    "intent": "Play music",
+    "slots": {},
+    "tokens": [
+      "let",
+      "me",
+      "hear",
+      "my",
+      "number",
+      "one",
+      "favorite",
+      "play",
+      "list"
+    ],
+    "bio_tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "id": "slurp_1035",
+    "speaker_id": "slurp_spk_1035",
+    "audio_path": "data/audio/slurp_1035.wav",
+    "transcript": "play me the latest song of adele",
+    "intent": "Play music",
+    "slots": {
+      "Artist": "adele"
+    },
+    "tokens": [
+      "play",
+      "me",
+      "the",
+      "latest",
+      "song",
+      "of",
+      "adele"
+    ],
+    "bio_tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-ARTIST"
+    ]
+  },
+  {
+    "id": "slurp_1130",
+    "speaker_id": "slurp_spk_1130",
+    "audio_path": "data/audio/slurp_1130.wav",
+    "transcript": "is it going to rain later today",
+    "intent": "Weather query",
+    "slots": {
+      "Date": "today"
+    },
+    "tokens": [
+      "is",
+      "it",
+      "going",
+      "to",
+      "rain",
+      "later",
+      "today"
+    ],
+    "bio_tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-DATE"
+    ]
+  },
+  {
+    "id": "slurp_17086",
+    "speaker_id": "slurp_spk_17086",
+    "audio_path": "data/audio/slurp_17086.wav",
+    "transcript": "reply to this please",
+    "intent": "Email contact",
+    "slots": {},
+    "tokens": [
+      "reply",
+      "to",
+      "this",
+      "please"
+    ],
+    "bio_tags": [
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "id": "slurp_4801",
+    "speaker_id": "slurp_spk_4801",
+    "audio_path": "data/audio/slurp_4801.wav",
+    "transcript": "what's the current temperature outside",
+    "intent": "Weather query",
+    "slots": {},
+    "tokens": [
+      "whats",
+      "the",
+      "current",
+      "temperature",
+      "outside"
+    ],
+    "bio_tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "id": "slurp_1131",
+    "speaker_id": "slurp_spk_1131",
+    "audio_path": "data/audio/slurp_1131.wav",
+    "transcript": "tell me the humidity level downtown today",
+    "intent": "Weather query",
+    "slots": {
+      "Location": "downtown",
+      "Date": "today"
+    },
+    "tokens": [
+      "tell",
+      "me",
+      "the",
+      "humidity",
+      "level",
+      "downtown",
+      "today"
+    ],
+    "bio_tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-LOCATION",
+      "B-DATE"
+    ]
+  },
+  {
+    "id": "slurp_1918",
+    "speaker_id": "slurp_spk_1918",
+    "audio_path": "data/audio/slurp_1918.wav",
+    "transcript": "what is the weather for the next seven days",
+    "intent": "Weather query",
+    "slots": {
+      "Time": "next seven days"
+    },
+    "tokens": [
+      "what",
+      "is",
+      "the",
+      "weather",
+      "for",
+      "the",
+      "next",
+      "seven",
+      "days"
+    ],
+    "bio_tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-TIME",
+      "I-TIME",
+      "I-TIME"
+    ]
+  },
+  {
+    "id": "slurp_3147",
+    "speaker_id": "slurp_spk_3147",
+    "audio_path": "data/audio/slurp_3147.wav",
+    "transcript": "play david bowie",
+    "intent": "Play music",
+    "slots": {
+      "Artist": "david bowie"
+    },
+    "tokens": [
+      "play",
+      "david",
+      "bowie"
+    ],
+    "bio_tags": [
+      "O",
+      "B-ARTIST",
+      "I-ARTIST"
+    ]
+  },
+  {
+    "id": "slurp_1936",
+    "speaker_id": "slurp_spk_1936",
+    "audio_path": "data/audio/slurp_1936.wav",
+    "transcript": "is it raining in boston",
+    "intent": "Weather query",
+    "slots": {
+      "Location": "boston"
+    },
+    "tokens": [
+      "is",
+      "it",
+      "raining",
+      "in",
+      "boston"
+    ],
+    "bio_tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-LOCATION"
+    ]
+  },
+  {
+    "id": "slurp_4218",
+    "speaker_id": "slurp_spk_4218",
+    "audio_path": "data/audio/slurp_4218.wav",
+    "transcript": "should i wear galoshes today",
+    "intent": "Weather query",
+    "slots": {
+      "Date": "today"
+    },
+    "tokens": [
+      "should",
+      "i",
+      "wear",
+      "galoshes",
+      "today"
+    ],
+    "bio_tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-DATE"
+    ]
+  },
+  {
+    "id": "slurp_16675",
+    "speaker_id": "slurp_spk_16675",
+    "audio_path": "data/audio/slurp_16675.wav",
+    "transcript": "email joejoe@gmail dot com",
+    "intent": "Email contact",
+    "slots": {},
+    "tokens": [
+      "email",
+      "joejoegmail",
+      "dot",
+      "com"
+    ],
+    "bio_tags": [
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "id": "slurp_6028",
+    "speaker_id": "slurp_spk_6028",
+    "audio_path": "data/audio/slurp_6028.wav",
+    "transcript": "play best hits",
+    "intent": "Play music",
+    "slots": {},
+    "tokens": [
+      "play",
+      "best",
+      "hits"
+    ],
+    "bio_tags": [
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "id": "slurp_8881",
+    "speaker_id": "slurp_spk_8881",
+    "audio_path": "data/audio/slurp_8881.wav",
+    "transcript": "schedule an alarm for next week's dentist appointment",
+    "intent": "Set alarm",
+    "slots": {
+      "Date": "next week's"
+    },
+    "tokens": [
+      "schedule",
+      "an",
+      "alarm",
+      "for",
+      "next",
+      "weeks",
+      "dentist",
+      "appointment"
+    ],
+    "bio_tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-DATE",
+      "I-DATE",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "id": "slurp_4489",
+    "speaker_id": "slurp_spk_4489",
+    "audio_path": "data/audio/slurp_4489.wav",
+    "transcript": "wake me up at eight o'clock",
+    "intent": "Set alarm",
+    "slots": {
+      "Time": "eight"
+    },
+    "tokens": [
+      "wake",
+      "me",
+      "up",
+      "at",
+      "eight",
+      "oclock"
+    ],
+    "bio_tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-TIME",
+      "O"
+    ]
+  },
+  {
+    "id": "slurp_3505",
+    "speaker_id": "slurp_spk_3505",
+    "audio_path": "data/audio/slurp_3505.wav",
+    "transcript": "what the weather going to be in nyc next week",
+    "intent": "Weather query",
+    "slots": {
+      "Location": "nyc",
+      "Date": "next week"
+    },
+    "tokens": [
+      "what",
+      "the",
+      "weather",
+      "going",
+      "to",
+      "be",
+      "in",
+      "nyc",
+      "next",
+      "week"
+    ],
+    "bio_tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-LOCATION",
+      "B-DATE",
+      "I-DATE"
+    ]
+  },
+  {
+    "id": "slurp_5800",
+    "speaker_id": "slurp_spk_5800",
+    "audio_path": "data/audio/slurp_5800.wav",
+    "transcript": "will i need a jacket after ten pm in my area",
+    "intent": "Weather query",
+    "slots": {
+      "Time": "after ten pm"
+    },
+    "tokens": [
+      "will",
+      "i",
+      "need",
+      "a",
+      "jacket",
+      "after",
+      "ten",
+      "pm",
+      "in",
+      "my",
+      "area"
+    ],
+    "bio_tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-TIME",
+      "I-TIME",
+      "I-TIME",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "id": "slurp_4265",
+    "speaker_id": "slurp_spk_4265",
+    "audio_path": "data/audio/slurp_4265.wav",
+    "transcript": "what is todays weather forecast",
+    "intent": "Weather query",
+    "slots": {
+      "Date": "todays"
+    },
+    "tokens": [
+      "what",
+      "is",
+      "todays",
+      "weather",
+      "forecast"
+    ],
+    "bio_tags": [
+      "O",
+      "O",
+      "B-DATE",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "id": "slurp_5589",
+    "speaker_id": "slurp_spk_5589",
+    "audio_path": "data/audio/slurp_5589.wav",
+    "transcript": "find weather report",
+    "intent": "Weather query",
+    "slots": {},
+    "tokens": [
+      "find",
+      "weather",
+      "report"
+    ],
+    "bio_tags": [
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "id": "slurp_6007",
+    "speaker_id": "slurp_spk_6007",
+    "audio_path": "data/audio/slurp_6007.wav",
+    "transcript": "should i close the window before i leave this afternoon",
+    "intent": "Weather query",
+    "slots": {
+      "Time": "before i leave this afternoon"
+    },
+    "tokens": [
+      "should",
+      "i",
+      "close",
+      "the",
+      "window",
+      "before",
+      "i",
+      "leave",
+      "this",
+      "afternoon"
+    ],
+    "bio_tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-TIME",
+      "I-TIME",
+      "I-TIME",
+      "I-TIME",
+      "I-TIME"
+    ]
+  },
+  {
+    "id": "slurp_4959",
+    "speaker_id": "slurp_spk_4959",
+    "audio_path": "data/audio/slurp_4959.wav",
+    "transcript": "play all third day",
+    "intent": "Play music",
+    "slots": {
+      "Artist": "third day"
+    },
+    "tokens": [
+      "play",
+      "all",
+      "third",
+      "day"
+    ],
+    "bio_tags": [
+      "O",
+      "O",
+      "B-ARTIST",
+      "I-ARTIST"
+    ]
+  },
+  {
+    "id": "slurp_4756",
+    "speaker_id": "slurp_spk_4756",
+    "audio_path": "data/audio/slurp_4756.wav",
+    "transcript": "i would like to listen to some down tempo",
+    "intent": "Play music",
+    "slots": {},
+    "tokens": [
+      "i",
+      "would",
+      "like",
+      "to",
+      "listen",
+      "to",
+      "some",
+      "down",
+      "tempo"
+    ],
+    "bio_tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "id": "slurp_5425",
+    "speaker_id": "slurp_spk_5425",
+    "audio_path": "data/audio/slurp_5425.wav",
+    "transcript": "start up a bjork album for me",
+    "intent": "Play music",
+    "slots": {
+      "Artist": "bjork"
+    },
+    "tokens": [
+      "start",
+      "up",
+      "a",
+      "bjork",
+      "album",
+      "for",
+      "me"
+    ],
+    "bio_tags": [
+      "O",
+      "O",
+      "O",
+      "B-ARTIST",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "id": "slurp_1798",
+    "speaker_id": "slurp_spk_1798",
+    "audio_path": "data/audio/slurp_1798.wav",
+    "transcript": "play favourite music",
+    "intent": "Play music",
+    "slots": {},
+    "tokens": [
+      "play",
+      "favourite",
+      "music"
+    ],
+    "bio_tags": [
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "id": "slurp_8931",
+    "speaker_id": "slurp_spk_8931",
+    "audio_path": "data/audio/slurp_8931.wav",
+    "transcript": "put alarm for this meeting",
+    "intent": "Set alarm",
+    "slots": {},
+    "tokens": [
+      "put",
+      "alarm",
+      "for",
+      "this",
+      "meeting"
+    ],
+    "bio_tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "id": "slurp_3918",
+    "speaker_id": "slurp_spk_3918",
+    "audio_path": "data/audio/slurp_3918.wav",
+    "transcript": "i want to listen to the beatles greatest hits",
+    "intent": "Play music",
+    "slots": {
+      "Artist": "beatles"
+    },
+    "tokens": [
+      "i",
+      "want",
+      "to",
+      "listen",
+      "to",
+      "the",
+      "beatles",
+      "greatest",
+      "hits"
+    ],
+    "bio_tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-ARTIST",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "id": "slurp_5507",
+    "speaker_id": "slurp_spk_5507",
+    "audio_path": "data/audio/slurp_5507.wav",
+    "transcript": "please arrange to wake me up at three am alarm",
+    "intent": "Set alarm",
+    "slots": {
+      "Time": "three am"
+    },
+    "tokens": [
+      "please",
+      "arrange",
+      "to",
+      "wake",
+      "me",
+      "up",
+      "at",
+      "three",
+      "am",
+      "alarm"
+    ],
+    "bio_tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-TIME",
+      "I-TIME",
+      "O"
+    ]
+  },
+  {
+    "id": "slurp_17014",
+    "speaker_id": "slurp_spk_17014",
+    "audio_path": "data/audio/slurp_17014.wav",
+    "transcript": "reply to the email",
+    "intent": "Email contact",
+    "slots": {},
+    "tokens": [
+      "reply",
+      "to",
+      "the",
+      "email"
+    ],
+    "bio_tags": [
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "id": "slurp_2344",
+    "speaker_id": "slurp_spk_2344",
+    "audio_path": "data/audio/slurp_2344.wav",
+    "transcript": "what will the weather be like in oklahoma city on monday",
+    "intent": "Weather query",
+    "slots": {
+      "Location": "oklahoma city",
+      "Date": "monday"
+    },
+    "tokens": [
+      "what",
+      "will",
+      "the",
+      "weather",
+      "be",
+      "like",
+      "in",
+      "oklahoma",
+      "city",
+      "on",
+      "monday"
+    ],
+    "bio_tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-LOCATION",
+      "I-LOCATION",
+      "O",
+      "B-DATE"
+    ]
+  },
+  {
+    "id": "slurp_5819",
+    "speaker_id": "slurp_spk_5819",
+    "audio_path": "data/audio/slurp_5819.wav",
+    "transcript": "play some blues by atif aslam",
+    "intent": "Play music",
+    "slots": {
+      "Artist": "atif aslam"
+    },
+    "tokens": [
+      "play",
+      "some",
+      "blues",
+      "by",
+      "atif",
+      "aslam"
+    ],
+    "bio_tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-ARTIST",
+      "I-ARTIST"
+    ]
+  },
+  {
+    "id": "slurp_627",
+    "speaker_id": "slurp_spk_627",
+    "audio_path": "data/audio/slurp_627.wav",
+    "transcript": "play the last hit song of metallica last album please",
+    "intent": "Play music",
+    "slots": {
+      "Artist": "metallica"
+    },
+    "tokens": [
+      "play",
+      "the",
+      "last",
+      "hit",
+      "song",
+      "of",
+      "metallica",
+      "last",
+      "album",
+      "please"
+    ],
+    "bio_tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-ARTIST",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "id": "slurp_5874",
+    "speaker_id": "slurp_spk_5874",
+    "audio_path": "data/audio/slurp_5874.wav",
+    "transcript": "should i wear a coat to the pool",
+    "intent": "Weather query",
+    "slots": {
+      "Location": "pool"
+    },
+    "tokens": [
+      "should",
+      "i",
+      "wear",
+      "a",
+      "coat",
+      "to",
+      "the",
+      "pool"
+    ],
+    "bio_tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-LOCATION"
+    ]
+  },
+  {
+    "id": "slurp_7083",
+    "speaker_id": "slurp_spk_7083",
+    "audio_path": "data/audio/slurp_7083.wav",
+    "transcript": "set a reminder alarm for my five pm meeting please",
+    "intent": "Set alarm",
+    "slots": {
+      "Time": "five pm"
+    },
+    "tokens": [
+      "set",
+      "a",
+      "reminder",
+      "alarm",
+      "for",
+      "my",
+      "five",
+      "pm",
+      "meeting",
+      "please"
+    ],
+    "bio_tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-TIME",
+      "I-TIME",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "id": "slurp_602",
+    "speaker_id": "slurp_spk_602",
+    "audio_path": "data/audio/slurp_602.wav",
+    "transcript": "set alarm to begin",
+    "intent": "Set alarm",
+    "slots": {},
+    "tokens": [
+      "set",
+      "alarm",
+      "to",
+      "begin"
+    ],
+    "bio_tags": [
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "id": "slurp_3760",
+    "speaker_id": "slurp_spk_3760",
+    "audio_path": "data/audio/slurp_3760.wav",
+    "transcript": "i need a six am wakeup call",
+    "intent": "Set alarm",
+    "slots": {
+      "Time": "six am"
+    },
+    "tokens": [
+      "i",
+      "need",
+      "a",
+      "six",
+      "am",
+      "wakeup",
+      "call"
+    ],
+    "bio_tags": [
+      "O",
+      "O",
+      "O",
+      "B-TIME",
+      "I-TIME",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "id": "slurp_233",
+    "speaker_id": "slurp_spk_233",
+    "audio_path": "data/audio/slurp_233.wav",
+    "transcript": "set an alarm for four in the afternoon",
+    "intent": "Set alarm",
+    "slots": {
+      "Time": "four"
+    },
+    "tokens": [
+      "set",
+      "an",
+      "alarm",
+      "for",
+      "four",
+      "in",
+      "the",
+      "afternoon"
+    ],
+    "bio_tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-TIME",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "id": "slurp_3559",
+    "speaker_id": "slurp_spk_3559",
+    "audio_path": "data/audio/slurp_3559.wav",
+    "transcript": "switch to my workout playlist",
+    "intent": "Play music",
+    "slots": {},
+    "tokens": [
+      "switch",
+      "to",
+      "my",
+      "workout",
+      "playlist"
+    ],
+    "bio_tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "id": "slurp_2341",
+    "speaker_id": "slurp_spk_2341",
+    "audio_path": "data/audio/slurp_2341.wav",
+    "transcript": "i need to know current weather in new york city",
+    "intent": "Weather query",
+    "slots": {
+      "Location": "new york"
+    },
+    "tokens": [
+      "i",
+      "need",
+      "to",
+      "know",
+      "current",
+      "weather",
+      "in",
+      "new",
+      "york",
+      "city"
+    ],
+    "bio_tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-LOCATION",
+      "I-LOCATION",
+      "O"
+    ]
+  },
+  {
+    "id": "slurp_15840",
+    "speaker_id": "slurp_spk_15840",
+    "audio_path": "data/audio/slurp_15840.wav",
+    "transcript": "send an email to ray",
+    "intent": "Email contact",
+    "slots": {
+      "Contact": "ray"
+    },
+    "tokens": [
+      "send",
+      "an",
+      "email",
+      "to",
+      "ray"
+    ],
+    "bio_tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-CONTACT"
+    ]
+  },
+  {
+    "id": "slurp_72",
+    "speaker_id": "slurp_spk_72",
+    "audio_path": "data/audio/slurp_72.wav",
+    "transcript": "start playing music from favourites",
+    "intent": "Play music",
+    "slots": {},
+    "tokens": [
+      "start",
+      "playing",
+      "music",
+      "from",
+      "favourites"
+    ],
+    "bio_tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "id": "slurp_4627",
+    "speaker_id": "slurp_spk_4627",
+    "audio_path": "data/audio/slurp_4627.wav",
+    "transcript": "is it supposed to rain tomorrow",
+    "intent": "Weather query",
+    "slots": {
+      "Date": "tomorrow"
+    },
+    "tokens": [
+      "is",
+      "it",
+      "supposed",
+      "to",
+      "rain",
+      "tomorrow"
+    ],
+    "bio_tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-DATE"
+    ]
+  },
+  {
+    "id": "slurp_16208",
+    "speaker_id": "slurp_spk_16208",
+    "audio_path": "data/audio/slurp_16208.wav",
+    "transcript": "email tom the date and time of tomorrow's meeting",
+    "intent": "Email contact",
+    "slots": {
+      "Contact": "tom",
+      "Date": "tomorrow's"
+    },
+    "tokens": [
+      "email",
+      "tom",
+      "the",
+      "date",
+      "and",
+      "time",
+      "of",
+      "tomorrows",
+      "meeting"
+    ],
+    "bio_tags": [
+      "O",
+      "B-CONTACT",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-DATE",
+      "O"
+    ]
+  },
+  {
+    "id": "slurp_4781",
+    "speaker_id": "slurp_spk_4781",
+    "audio_path": "data/audio/slurp_4781.wav",
+    "transcript": "wake me up at six thirty",
+    "intent": "Set alarm",
+    "slots": {
+      "Time": "six thirty"
+    },
+    "tokens": [
+      "wake",
+      "me",
+      "up",
+      "at",
+      "six",
+      "thirty"
+    ],
+    "bio_tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-TIME",
+      "I-TIME"
+    ]
+  },
+  {
+    "id": "slurp_3555",
+    "speaker_id": "slurp_spk_3555",
+    "audio_path": "data/audio/slurp_3555.wav",
+    "transcript": "will it be windy tonight",
+    "intent": "Weather query",
+    "slots": {},
+    "tokens": [
+      "will",
+      "it",
+      "be",
+      "windy",
+      "tonight"
+    ],
+    "bio_tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "id": "slurp_4133",
+    "speaker_id": "slurp_spk_4133",
+    "audio_path": "data/audio/slurp_4133.wav",
+    "transcript": "tell me how many inches of snow did new york city get today",
+    "intent": "Weather query",
+    "slots": {
+      "Location": "new york city",
+      "Date": "today"
+    },
+    "tokens": [
+      "tell",
+      "me",
+      "how",
+      "many",
+      "inches",
+      "of",
+      "snow",
+      "did",
+      "new",
+      "york",
+      "city",
+      "get",
+      "today"
+    ],
+    "bio_tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-LOCATION",
+      "I-LOCATION",
+      "I-LOCATION",
+      "O",
+      "B-DATE"
+    ]
+  },
+  {
+    "id": "slurp_16598",
+    "speaker_id": "slurp_spk_16598",
+    "audio_path": "data/audio/slurp_16598.wav",
+    "transcript": "reply yes to this",
+    "intent": "Email contact",
+    "slots": {},
+    "tokens": [
+      "reply",
+      "yes",
+      "to",
+      "this"
+    ],
+    "bio_tags": [
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "id": "slurp_180",
+    "speaker_id": "slurp_spk_180",
+    "audio_path": "data/audio/slurp_180.wav",
+    "transcript": "what is the weather now",
+    "intent": "Weather query",
+    "slots": {},
+    "tokens": [
+      "what",
+      "is",
+      "the",
+      "weather",
+      "now"
+    ],
+    "bio_tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "id": "slurp_2537",
+    "speaker_id": "slurp_spk_2537",
+    "audio_path": "data/audio/slurp_2537.wav",
+    "transcript": "play list five",
+    "intent": "Play music",
+    "slots": {},
+    "tokens": [
+      "play",
+      "list",
+      "five"
+    ],
+    "bio_tags": [
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "id": "slurp_4916",
+    "speaker_id": "slurp_spk_4916",
+    "audio_path": "data/audio/slurp_4916.wav",
+    "transcript": "ten day forecast for baltimore",
+    "intent": "Weather query",
+    "slots": {
+      "Time": "ten day",
+      "Location": "baltimore"
+    },
+    "tokens": [
+      "ten",
+      "day",
+      "forecast",
+      "for",
+      "baltimore"
+    ],
+    "bio_tags": [
+      "B-TIME",
+      "I-TIME",
+      "O",
+      "O",
+      "B-LOCATION"
+    ]
+  },
+  {
+    "id": "slurp_5588",
+    "speaker_id": "slurp_spk_5588",
+    "audio_path": "data/audio/slurp_5588.wav",
+    "transcript": "do i need a hat",
+    "intent": "Weather query",
+    "slots": {},
+    "tokens": [
+      "do",
+      "i",
+      "need",
+      "a",
+      "hat"
+    ],
+    "bio_tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "id": "slurp_16114",
+    "speaker_id": "slurp_spk_16114",
+    "audio_path": "data/audio/slurp_16114.wav",
+    "transcript": "reply to all emails received from ten pm to nine am",
+    "intent": "Email contact",
+    "slots": {
+      "Time": "ten pm"
+    },
+    "tokens": [
+      "reply",
+      "to",
+      "all",
+      "emails",
+      "received",
+      "from",
+      "ten",
+      "pm",
+      "to",
+      "nine",
+      "am"
+    ],
+    "bio_tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-TIME",
+      "I-TIME",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "id": "slurp_4478",
+    "speaker_id": "slurp_spk_4478",
+    "audio_path": "data/audio/slurp_4478.wav",
+    "transcript": "after this one play song",
+    "intent": "Play music",
+    "slots": {},
+    "tokens": [
+      "after",
+      "this",
+      "one",
+      "play",
+      "song"
+    ],
+    "bio_tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "id": "slurp_5821",
+    "speaker_id": "slurp_spk_5821",
+    "audio_path": "data/audio/slurp_5821.wav",
+    "transcript": "i want to dance to the tune of raghu dixit",
+    "intent": "Play music",
+    "slots": {
+      "Artist": "raghu dixit"
+    },
+    "tokens": [
+      "i",
+      "want",
+      "to",
+      "dance",
+      "to",
+      "the",
+      "tune",
+      "of",
+      "raghu",
+      "dixit"
+    ],
+    "bio_tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-ARTIST",
+      "I-ARTIST"
+    ]
+  },
+  {
+    "id": "slurp_13004",
+    "speaker_id": "slurp_spk_13004",
+    "audio_path": "data/audio/slurp_13004.wav",
+    "transcript": "what are the probability that it will rain today",
+    "intent": "Weather query",
+    "slots": {
+      "Date": "today"
+    },
+    "tokens": [
+      "what",
+      "are",
+      "the",
+      "probability",
+      "that",
+      "it",
+      "will",
+      "rain",
+      "today"
+    ],
+    "bio_tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-DATE"
+    ]
+  },
+  {
+    "id": "slurp_16702",
+    "speaker_id": "slurp_spk_16702",
+    "audio_path": "data/audio/slurp_16702.wav",
+    "transcript": "locate jen's most recent email so i can reply",
+    "intent": "Email contact",
+    "slots": {
+      "Contact": "jen's"
+    },
+    "tokens": [
+      "locate",
+      "jens",
+      "most",
+      "recent",
+      "email",
+      "so",
+      "i",
+      "can",
+      "reply"
+    ],
+    "bio_tags": [
+      "O",
+      "B-CONTACT",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "id": "slurp_3856",
+    "speaker_id": "slurp_spk_3856",
+    "audio_path": "data/audio/slurp_3856.wav",
+    "transcript": "is it going to be sunny tomorrow",
+    "intent": "Weather query",
+    "slots": {
+      "Date": "tomorrow"
+    },
+    "tokens": [
+      "is",
+      "it",
+      "going",
+      "to",
+      "be",
+      "sunny",
+      "tomorrow"
+    ],
+    "bio_tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-DATE"
+    ]
+  },
+  {
+    "id": "slurp_16267",
+    "speaker_id": "slurp_spk_16267",
+    "audio_path": "data/audio/slurp_16267.wav",
+    "transcript": "email to my family saying i love you all",
+    "intent": "Email contact",
+    "slots": {
+      "Contact": "family"
+    },
+    "tokens": [
+      "email",
+      "to",
+      "my",
+      "family",
+      "saying",
+      "i",
+      "love",
+      "you",
+      "all"
+    ],
+    "bio_tags": [
+      "O",
+      "O",
+      "O",
+      "B-CONTACT",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "id": "slurp_2508",
+    "speaker_id": "slurp_spk_2508",
+    "audio_path": "data/audio/slurp_2508.wav",
+    "transcript": "i need to set an alarm for next friday at noon",
+    "intent": "Set alarm",
+    "slots": {
+      "Date": "friday"
+    },
+    "tokens": [
+      "i",
+      "need",
+      "to",
+      "set",
+      "an",
+      "alarm",
+      "for",
+      "next",
+      "friday",
+      "at",
+      "noon"
+    ],
+    "bio_tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-DATE",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "id": "slurp_16231",
+    "speaker_id": "slurp_spk_16231",
+    "audio_path": "data/audio/slurp_16231.wav",
+    "transcript": "please respond to greg's email stating that his idea is fantastic",
+    "intent": "Email contact",
+    "slots": {
+      "Contact": "greg's"
+    },
+    "tokens": [
+      "please",
+      "respond",
+      "to",
+      "gregs",
+      "email",
+      "stating",
+      "that",
+      "his",
+      "idea",
+      "is",
+      "fantastic"
+    ],
+    "bio_tags": [
+      "O",
+      "O",
+      "O",
+      "B-CONTACT",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "id": "slurp_2857",
+    "speaker_id": "slurp_spk_2857",
+    "audio_path": "data/audio/slurp_2857.wav",
+    "transcript": "what is the weather going to be like today",
+    "intent": "Weather query",
+    "slots": {
+      "Date": "today"
+    },
+    "tokens": [
+      "what",
+      "is",
+      "the",
+      "weather",
+      "going",
+      "to",
+      "be",
+      "like",
+      "today"
+    ],
+    "bio_tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-DATE"
+    ]
+  },
+  {
+    "id": "slurp_16835",
+    "speaker_id": "slurp_spk_16835",
+    "audio_path": "data/audio/slurp_16835.wav",
+    "transcript": "send the email to this new email address",
+    "intent": "Email contact",
+    "slots": {},
+    "tokens": [
+      "send",
+      "the",
+      "email",
+      "to",
+      "this",
+      "new",
+      "email",
+      "address"
+    ],
+    "bio_tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "id": "slurp_16509",
+    "speaker_id": "slurp_spk_16509",
+    "audio_path": "data/audio/slurp_16509.wav",
+    "transcript": "answer email",
+    "intent": "Email contact",
+    "slots": {},
+    "tokens": [
+      "answer",
+      "email"
+    ],
+    "bio_tags": [
+      "O",
+      "O"
+    ]
+  },
+  {
+    "id": "slurp_16516",
+    "speaker_id": "slurp_spk_16516",
+    "audio_path": "data/audio/slurp_16516.wav",
+    "transcript": "reply to this email",
+    "intent": "Email contact",
+    "slots": {},
+    "tokens": [
+      "reply",
+      "to",
+      "this",
+      "email"
+    ],
+    "bio_tags": [
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "id": "slurp_950",
+    "speaker_id": "slurp_spk_950",
+    "audio_path": "data/audio/slurp_950.wav",
+    "transcript": "what is the weather like in new york",
+    "intent": "Weather query",
+    "slots": {
+      "Location": "new york"
+    },
+    "tokens": [
+      "what",
+      "is",
+      "the",
+      "weather",
+      "like",
+      "in",
+      "new",
+      "york"
+    ],
+    "bio_tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-LOCATION",
+      "I-LOCATION"
+    ]
+  },
+  {
+    "id": "slurp_2240",
+    "speaker_id": "slurp_spk_2240",
+    "audio_path": "data/audio/slurp_2240.wav",
+    "transcript": "weather forecast for this week",
+    "intent": "Weather query",
+    "slots": {
+      "Date": "this week"
+    },
+    "tokens": [
+      "weather",
+      "forecast",
+      "for",
+      "this",
+      "week"
+    ],
+    "bio_tags": [
+      "O",
+      "O",
+      "O",
+      "B-DATE",
+      "I-DATE"
+    ]
+  },
+  {
+    "id": "slurp_17012",
+    "speaker_id": "slurp_spk_17012",
+    "audio_path": "data/audio/slurp_17012.wav",
+    "transcript": "i need an email to be sent to sdfa@hotmail dot com",
+    "intent": "Email contact",
+    "slots": {},
+    "tokens": [
+      "i",
+      "need",
+      "an",
+      "email",
+      "to",
+      "be",
+      "sent",
+      "to",
+      "sdfahotmail",
+      "dot",
+      "com"
+    ],
+    "bio_tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "id": "slurp_5293",
+    "speaker_id": "slurp_spk_5293",
+    "audio_path": "data/audio/slurp_5293.wav",
+    "transcript": "alarm set",
+    "intent": "Set alarm",
+    "slots": {},
+    "tokens": [
+      "alarm",
+      "set"
+    ],
+    "bio_tags": [
+      "O",
+      "O"
+    ]
+  },
+  {
+    "id": "slurp_15764",
+    "speaker_id": "slurp_spk_15764",
+    "audio_path": "data/audio/slurp_15764.wav",
+    "transcript": "hey please reply to last pawel's email",
+    "intent": "Email contact",
+    "slots": {
+      "Contact": "pawel's"
+    },
+    "tokens": [
+      "hey",
+      "please",
+      "reply",
+      "to",
+      "last",
+      "pawels",
+      "email"
+    ],
+    "bio_tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-CONTACT",
+      "O"
+    ]
+  },
+  {
+    "id": "slurp_5670",
+    "speaker_id": "slurp_spk_5670",
+    "audio_path": "data/audio/slurp_5670.wav",
+    "transcript": "get a forecast about wind speed tonight",
+    "intent": "Weather query",
+    "slots": {},
+    "tokens": [
+      "get",
+      "a",
+      "forecast",
+      "about",
+      "wind",
+      "speed",
+      "tonight"
+    ],
+    "bio_tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "id": "slurp_16988",
+    "speaker_id": "slurp_spk_16988",
+    "audio_path": "data/audio/slurp_16988.wav",
+    "transcript": "please say to the email that sent me george i need the money now its urgent",
+    "intent": "Email contact",
+    "slots": {
+      "Contact": "george"
+    },
+    "tokens": [
+      "please",
+      "say",
+      "to",
+      "the",
+      "email",
+      "that",
+      "sent",
+      "me",
+      "george",
+      "i",
+      "need",
+      "the",
+      "money",
+      "now",
+      "its",
+      "urgent"
+    ],
+    "bio_tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-CONTACT",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "id": "slurp_16054",
+    "speaker_id": "slurp_spk_16054",
+    "audio_path": "data/audio/slurp_16054.wav",
+    "transcript": "send mail to john for money",
+    "intent": "Email contact",
+    "slots": {
+      "Contact": "john"
+    },
+    "tokens": [
+      "send",
+      "mail",
+      "to",
+      "john",
+      "for",
+      "money"
+    ],
+    "bio_tags": [
+      "O",
+      "O",
+      "O",
+      "B-CONTACT",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "id": "slurp_792",
+    "speaker_id": "slurp_spk_792",
+    "audio_path": "data/audio/slurp_792.wav",
+    "transcript": "is summer going on",
+    "intent": "Weather query",
+    "slots": {},
+    "tokens": [
+      "is",
+      "summer",
+      "going",
+      "on"
+    ],
+    "bio_tags": [
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "id": "slurp_16943",
+    "speaker_id": "slurp_spk_16943",
+    "audio_path": "data/audio/slurp_16943.wav",
+    "transcript": "send email to grandma subject saturday message we are dropping by on saturday see you then",
+    "intent": "Email contact",
+    "slots": {
+      "Contact": "grandma"
+    },
+    "tokens": [
+      "send",
+      "email",
+      "to",
+      "grandma",
+      "subject",
+      "saturday",
+      "message",
+      "we",
+      "are",
+      "dropping",
+      "by",
+      "on",
+      "saturday",
+      "see",
+      "you",
+      "then"
+    ],
+    "bio_tags": [
+      "O",
+      "O",
+      "O",
+      "B-CONTACT",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "id": "slurp_16213",
+    "speaker_id": "slurp_spk_16213",
+    "audio_path": "data/audio/slurp_16213.wav",
+    "transcript": "send an email to dad how is the weather this week",
+    "intent": "Email contact",
+    "slots": {
+      "Contact": "dad",
+      "Date": "this week"
+    },
+    "tokens": [
+      "send",
+      "an",
+      "email",
+      "to",
+      "dad",
+      "how",
+      "is",
+      "the",
+      "weather",
+      "this",
+      "week"
+    ],
+    "bio_tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-CONTACT",
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-DATE",
+      "I-DATE"
+    ]
+  },
+  {
+    "id": "slurp_5440",
+    "speaker_id": "slurp_spk_5440",
+    "audio_path": "data/audio/slurp_5440.wav",
+    "transcript": "can i go without coat now",
+    "intent": "Weather query",
+    "slots": {},
+    "tokens": [
+      "can",
+      "i",
+      "go",
+      "without",
+      "coat",
+      "now"
+    ],
+    "bio_tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "id": "slurp_591",
+    "speaker_id": "slurp_spk_591",
+    "audio_path": "data/audio/slurp_591.wav",
+    "transcript": "how warm is it now",
+    "intent": "Weather query",
+    "slots": {},
+    "tokens": [
+      "how",
+      "warm",
+      "is",
+      "it",
+      "now"
+    ],
+    "bio_tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "id": "slurp_15803",
+    "speaker_id": "slurp_spk_15803",
+    "audio_path": "data/audio/slurp_15803.wav",
+    "transcript": "email my sister about mom's birthday jane we should think about arranging the party at the park",
+    "intent": "Email contact",
+    "slots": {
+      "Contact": "sister"
+    },
+    "tokens": [
+      "email",
+      "my",
+      "sister",
+      "about",
+      "moms",
+      "birthday",
+      "jane",
+      "we",
+      "should",
+      "think",
+      "about",
+      "arranging",
+      "the",
+      "party",
+      "at",
+      "the",
+      "park"
+    ],
+    "bio_tags": [
+      "O",
+      "O",
+      "B-CONTACT",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "id": "slurp_3211",
+    "speaker_id": "slurp_spk_3211",
+    "audio_path": "data/audio/slurp_3211.wav",
+    "transcript": "wake me up at this time",
+    "intent": "Set alarm",
+    "slots": {},
+    "tokens": [
+      "wake",
+      "me",
+      "up",
+      "at",
+      "this",
+      "time"
+    ],
+    "bio_tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "id": "slurp_16567",
+    "speaker_id": "slurp_spk_16567",
+    "audio_path": "data/audio/slurp_16567.wav",
+    "transcript": "email dad about fixing my car",
+    "intent": "Email contact",
+    "slots": {
+      "Contact": "dad"
+    },
+    "tokens": [
+      "email",
+      "dad",
+      "about",
+      "fixing",
+      "my",
+      "car"
+    ],
+    "bio_tags": [
+      "O",
+      "B-CONTACT",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "id": "slurp_15780",
+    "speaker_id": "slurp_spk_15780",
+    "audio_path": "data/audio/slurp_15780.wav",
+    "transcript": "email to caroline how are you can you send me updates on last project cheers tomasz",
+    "intent": "Email contact",
+    "slots": {
+      "Contact": "caroline"
+    },
+    "tokens": [
+      "email",
+      "to",
+      "caroline",
+      "how",
+      "are",
+      "you",
+      "can",
+      "you",
+      "send",
+      "me",
+      "updates",
+      "on",
+      "last",
+      "project",
+      "cheers",
+      "tomasz"
+    ],
+    "bio_tags": [
+      "O",
+      "O",
+      "B-CONTACT",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "id": "slurp_17126",
+    "speaker_id": "slurp_spk_17126",
+    "audio_path": "data/audio/slurp_17126.wav",
+    "transcript": "answer paul's email",
+    "intent": "Email contact",
+    "slots": {
+      "Contact": "paul's"
+    },
+    "tokens": [
+      "answer",
+      "pauls",
+      "email"
+    ],
+    "bio_tags": [
+      "O",
+      "B-CONTACT",
+      "O"
+    ]
+  },
+  {
+    "id": "slurp_15940",
+    "speaker_id": "slurp_spk_15940",
+    "audio_path": "data/audio/slurp_15940.wav",
+    "transcript": "reply to the latest email",
+    "intent": "Email contact",
+    "slots": {},
+    "tokens": [
+      "reply",
+      "to",
+      "the",
+      "latest",
+      "email"
+    ],
+    "bio_tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "id": "slurp_3462",
+    "speaker_id": "slurp_spk_3462",
+    "audio_path": "data/audio/slurp_3462.wav",
+    "transcript": "send me a wake up alert at seven am tomorrow morning",
+    "intent": "Set alarm",
+    "slots": {
+      "Time": "seven am",
+      "Date": "tomorrow"
+    },
+    "tokens": [
+      "send",
+      "me",
+      "a",
+      "wake",
+      "up",
+      "alert",
+      "at",
+      "seven",
+      "am",
+      "tomorrow",
+      "morning"
+    ],
+    "bio_tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-TIME",
+      "I-TIME",
+      "B-DATE",
+      "O"
+    ]
+  },
+  {
+    "id": "slurp_3987",
+    "speaker_id": "slurp_spk_3987",
+    "audio_path": "data/audio/slurp_3987.wav",
+    "transcript": "could you please set an alarm at six am",
+    "intent": "Set alarm",
+    "slots": {
+      "Time": "six am"
+    },
+    "tokens": [
+      "could",
+      "you",
+      "please",
+      "set",
+      "an",
+      "alarm",
+      "at",
+      "six",
+      "am"
+    ],
+    "bio_tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-TIME",
+      "I-TIME"
+    ]
+  },
+  {
+    "id": "slurp_2193",
+    "speaker_id": "slurp_spk_2193",
+    "audio_path": "data/audio/slurp_2193.wav",
+    "transcript": "make an alarm",
+    "intent": "Set alarm",
+    "slots": {},
+    "tokens": [
+      "make",
+      "an",
+      "alarm"
+    ],
+    "bio_tags": [
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "id": "slurp_17079",
+    "speaker_id": "slurp_spk_17079",
+    "audio_path": "data/audio/slurp_17079.wav",
+    "transcript": "send a sorry for your loss email to pat",
+    "intent": "Email contact",
+    "slots": {
+      "Contact": "pat"
+    },
+    "tokens": [
+      "send",
+      "a",
+      "sorry",
+      "for",
+      "your",
+      "loss",
+      "email",
+      "to",
+      "pat"
+    ],
+    "bio_tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-CONTACT"
+    ]
+  },
+  {
+    "id": "slurp_7177",
+    "speaker_id": "slurp_spk_7177",
+    "audio_path": "data/audio/slurp_7177.wav",
+    "transcript": "please send a mail to mr richard stating that i going to met him on first of february twenty seventeen at five pm at this office",
+    "intent": "Email contact",
+    "slots": {
+      "Contact": "mr richard",
+      "Date": "first of february twenty seventeen",
+      "Time": "five pm",
+      "Location": "office"
+    },
+    "tokens": [
+      "please",
+      "send",
+      "a",
+      "mail",
+      "to",
+      "mr",
+      "richard",
+      "stating",
+      "that",
+      "i",
+      "going",
+      "to",
+      "met",
+      "him",
+      "on",
+      "first",
+      "of",
+      "february",
+      "twenty",
+      "seventeen",
+      "at",
+      "five",
+      "pm",
+      "at",
+      "this",
+      "office"
+    ],
+    "bio_tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-CONTACT",
+      "I-CONTACT",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-DATE",
+      "I-DATE",
+      "I-DATE",
+      "I-DATE",
+      "I-DATE",
+      "O",
+      "B-TIME",
+      "I-TIME",
+      "O",
+      "O",
+      "B-LOCATION"
+    ]
+  },
+  {
+    "id": "slurp_16511",
+    "speaker_id": "slurp_spk_16511",
+    "audio_path": "data/audio/slurp_16511.wav",
+    "transcript": "send chris an email say do you have plans tonight want to go to dinner",
+    "intent": "Email contact",
+    "slots": {
+      "Contact": "chris"
+    },
+    "tokens": [
+      "send",
+      "chris",
+      "an",
+      "email",
+      "say",
+      "do",
+      "you",
+      "have",
+      "plans",
+      "tonight",
+      "want",
+      "to",
+      "go",
+      "to",
+      "dinner"
+    ],
+    "bio_tags": [
+      "O",
+      "B-CONTACT",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "id": "slurp_3475",
+    "speaker_id": "slurp_spk_3475",
+    "audio_path": "data/audio/slurp_3475.wav",
+    "transcript": "wake me at daybreak",
+    "intent": "Set alarm",
+    "slots": {
+      "Time": "daybreak"
+    },
+    "tokens": [
+      "wake",
+      "me",
+      "at",
+      "daybreak"
+    ],
+    "bio_tags": [
+      "O",
+      "O",
+      "O",
+      "B-TIME"
+    ]
+  },
+  {
+    "id": "slurp_1132",
+    "speaker_id": "slurp_spk_1132",
+    "audio_path": "data/audio/slurp_1132.wav",
+    "transcript": "put alarm on",
+    "intent": "Set alarm",
+    "slots": {},
+    "tokens": [
+      "put",
+      "alarm",
+      "on"
+    ],
+    "bio_tags": [
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "id": "slurp_94",
+    "speaker_id": "slurp_spk_94",
+    "audio_path": "data/audio/slurp_94.wav",
+    "transcript": "set an alarm forty minutes from now",
+    "intent": "Set alarm",
+    "slots": {
+      "Time": "forty minutes from now"
+    },
+    "tokens": [
+      "set",
+      "an",
+      "alarm",
+      "forty",
+      "minutes",
+      "from",
+      "now"
+    ],
+    "bio_tags": [
+      "O",
+      "O",
+      "O",
+      "B-TIME",
+      "I-TIME",
+      "I-TIME",
+      "I-TIME"
+    ]
+  },
+  {
+    "id": "slurp_3985",
+    "speaker_id": "slurp_spk_3985",
+    "audio_path": "data/audio/slurp_3985.wav",
+    "transcript": "please set an alarm at six am",
+    "intent": "Set alarm",
+    "slots": {
+      "Time": "six am"
+    },
+    "tokens": [
+      "please",
+      "set",
+      "an",
+      "alarm",
+      "at",
+      "six",
+      "am"
+    ],
+    "bio_tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-TIME",
+      "I-TIME"
+    ]
+  },
+  {
+    "id": "slurp_1912",
+    "speaker_id": "slurp_spk_1912",
+    "audio_path": "data/audio/slurp_1912.wav",
+    "transcript": "set alarm at five am",
+    "intent": "Set alarm",
+    "slots": {
+      "Time": "five am"
+    },
+    "tokens": [
+      "set",
+      "alarm",
+      "at",
+      "five",
+      "am"
+    ],
+    "bio_tags": [
+      "O",
+      "O",
+      "O",
+      "B-TIME",
+      "I-TIME"
+    ]
+  },
+  {
+    "id": "slurp_3181",
+    "speaker_id": "slurp_spk_3181",
+    "audio_path": "data/audio/slurp_3181.wav",
+    "transcript": "set an eight hundred am alarm for next tuesday",
+    "intent": "Set alarm",
+    "slots": {
+      "Time": "eight hundred am",
+      "Date": "tuesday"
+    },
+    "tokens": [
+      "set",
+      "an",
+      "eight",
+      "hundred",
+      "am",
+      "alarm",
+      "for",
+      "next",
+      "tuesday"
+    ],
+    "bio_tags": [
+      "O",
+      "O",
+      "B-TIME",
+      "I-TIME",
+      "I-TIME",
+      "O",
+      "O",
+      "O",
+      "B-DATE"
+    ]
+  },
+  {
+    "id": "slurp_3385",
+    "speaker_id": "slurp_spk_3385",
+    "audio_path": "data/audio/slurp_3385.wav",
+    "transcript": "at seven am tomorrow morning ring the alarm",
+    "intent": "Set alarm",
+    "slots": {
+      "Time": "seven am",
+      "Date": "tomorrow"
+    },
+    "tokens": [
+      "at",
+      "seven",
+      "am",
+      "tomorrow",
+      "morning",
+      "ring",
+      "the",
+      "alarm"
+    ],
+    "bio_tags": [
+      "O",
+      "B-TIME",
+      "I-TIME",
+      "B-DATE",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "id": "slurp_5042",
+    "speaker_id": "slurp_spk_5042",
+    "audio_path": "data/audio/slurp_5042.wav",
+    "transcript": "alarm time for twelve pm",
+    "intent": "Set alarm",
+    "slots": {
+      "Time": "twelve pm"
+    },
+    "tokens": [
+      "alarm",
+      "time",
+      "for",
+      "twelve",
+      "pm"
+    ],
+    "bio_tags": [
+      "O",
+      "O",
+      "O",
+      "B-TIME",
+      "I-TIME"
+    ]
+  },
+  {
+    "id": "slurp_4490",
+    "speaker_id": "slurp_spk_4490",
+    "audio_path": "data/audio/slurp_4490.wav",
+    "transcript": "remind me at six thirty pm",
+    "intent": "Set alarm",
+    "slots": {
+      "Time": "six thirty pm"
+    },
+    "tokens": [
+      "remind",
+      "me",
+      "at",
+      "six",
+      "thirty",
+      "pm"
+    ],
+    "bio_tags": [
+      "O",
+      "O",
+      "O",
+      "B-TIME",
+      "I-TIME",
+      "I-TIME"
+    ]
+  },
+  {
+    "id": "slurp_1772",
+    "speaker_id": "slurp_spk_1772",
+    "audio_path": "data/audio/slurp_1772.wav",
+    "transcript": "please set alarm at five pm",
+    "intent": "Set alarm",
+    "slots": {
+      "Time": "five pm"
+    },
+    "tokens": [
+      "please",
+      "set",
+      "alarm",
+      "at",
+      "five",
+      "pm"
+    ],
+    "bio_tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-TIME",
+      "I-TIME"
+    ]
+  },
+  {
+    "id": "slurp_4878",
+    "speaker_id": "slurp_spk_4878",
+    "audio_path": "data/audio/slurp_4878.wav",
+    "transcript": "add a five am alarm in place of my nine pm alarm",
+    "intent": "Set alarm",
+    "slots": {
+      "Time": "five am"
+    },
+    "tokens": [
+      "add",
+      "a",
+      "five",
+      "am",
+      "alarm",
+      "in",
+      "place",
+      "of",
+      "my",
+      "nine",
+      "pm",
+      "alarm"
+    ],
+    "bio_tags": [
+      "O",
+      "O",
+      "B-TIME",
+      "I-TIME",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "id": "slurp_5162",
+    "speaker_id": "slurp_spk_5162",
+    "audio_path": "data/audio/slurp_5162.wav",
+    "transcript": "i wanna get up at six am",
+    "intent": "Set alarm",
+    "slots": {
+      "Time": "six am"
+    },
+    "tokens": [
+      "i",
+      "wanna",
+      "get",
+      "up",
+      "at",
+      "six",
+      "am"
+    ],
+    "bio_tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-TIME",
+      "I-TIME"
+    ]
+  },
+  {
+    "id": "slurp_3179",
+    "speaker_id": "slurp_spk_3179",
+    "audio_path": "data/audio/slurp_3179.wav",
+    "transcript": "please set an alarm for seven hundred and thirty am tomorrow",
+    "intent": "Set alarm",
+    "slots": {
+      "Time": "seven hundred and thirty am",
+      "Date": "tomorrow"
+    },
+    "tokens": [
+      "please",
+      "set",
+      "an",
+      "alarm",
+      "for",
+      "seven",
+      "hundred",
+      "and",
+      "thirty",
+      "am",
+      "tomorrow"
+    ],
+    "bio_tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-TIME",
+      "I-TIME",
+      "I-TIME",
+      "I-TIME",
+      "I-TIME",
+      "B-DATE"
+    ]
+  },
+  {
+    "id": "slurp_5173",
+    "speaker_id": "slurp_spk_5173",
+    "audio_path": "data/audio/slurp_5173.wav",
+    "transcript": "set a continuous alarm without the option to snooze for seven am please",
+    "intent": "Set alarm",
+    "slots": {
+      "Time": "seven am"
+    },
+    "tokens": [
+      "set",
+      "a",
+      "continuous",
+      "alarm",
+      "without",
+      "the",
+      "option",
+      "to",
+      "snooze",
+      "for",
+      "seven",
+      "am",
+      "please"
+    ],
+    "bio_tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-TIME",
+      "I-TIME",
+      "O"
+    ]
+  },
+  {
+    "id": "slurp_3759",
+    "speaker_id": "slurp_spk_3759",
+    "audio_path": "data/audio/slurp_3759.wav",
+    "transcript": "wake me up at seven am",
+    "intent": "Set alarm",
+    "slots": {
+      "Time": "seven am"
+    },
+    "tokens": [
+      "wake",
+      "me",
+      "up",
+      "at",
+      "seven",
+      "am"
+    ],
+    "bio_tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-TIME",
+      "I-TIME"
+    ]
+  },
+  {
+    "id": "slurp_2604",
+    "speaker_id": "slurp_spk_2604",
+    "audio_path": "data/audio/slurp_2604.wav",
+    "transcript": "set an alarm for one hour from now",
+    "intent": "Set alarm",
+    "slots": {
+      "Time": "one hour"
+    },
+    "tokens": [
+      "set",
+      "an",
+      "alarm",
+      "for",
+      "one",
+      "hour",
+      "from",
+      "now"
+    ],
+    "bio_tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-TIME",
+      "I-TIME",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "id": "slurp_611",
+    "speaker_id": "slurp_spk_611",
+    "audio_path": "data/audio/slurp_611.wav",
+    "transcript": "please set the alarm for next morning to seven am",
+    "intent": "Set alarm",
+    "slots": {
+      "Time": "seven am"
+    },
+    "tokens": [
+      "please",
+      "set",
+      "the",
+      "alarm",
+      "for",
+      "next",
+      "morning",
+      "to",
+      "seven",
+      "am"
+    ],
+    "bio_tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-TIME",
+      "I-TIME"
+    ]
+  },
+  {
+    "id": "slurp_6848",
+    "speaker_id": "slurp_spk_6848",
+    "audio_path": "data/audio/slurp_6848.wav",
+    "transcript": "wake me up on friday at five in the morning i need to catch the train",
+    "intent": "Set alarm",
+    "slots": {
+      "Date": "Friday",
+      "Time": "five"
+    },
+    "tokens": [
+      "wake",
+      "me",
+      "up",
+      "on",
+      "friday",
+      "at",
+      "five",
+      "in",
+      "the",
+      "morning",
+      "i",
+      "need",
+      "to",
+      "catch",
+      "the",
+      "train"
+    ],
+    "bio_tags": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-DATE",
+      "O",
+      "B-TIME",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  }
+]
